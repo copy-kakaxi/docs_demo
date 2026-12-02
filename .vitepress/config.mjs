@@ -66,7 +66,8 @@ nav: [
             { text: '[17]线程安全的链表', link: '/cpp/async/code_artifact' },
             { text: '[18]无锁并发栈(延迟链表)', link: '/cpp/async/18_safe_stack' },
             { text: '[19]无锁并发栈(风险指针)', link: '/cpp/async/19_hazard_pointers' },
-            { text: '[20]无锁并发栈(引用计数)', link: '/cpp/async/20_reference_counting' }
+            { text: '[20]无锁并发栈(引用计数)', link: '/cpp/async/20_reference_counting' },
+            { text: '[21]内存模型部分', link: '/cpp/async/21_memory_model' }
             
           ]
         }
