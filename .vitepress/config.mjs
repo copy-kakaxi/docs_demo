@@ -16,7 +16,7 @@ export default defineConfig({
 nav: [
       { text: '编程', items: [
         { text: 'C++', link: '/cpp/async/threadsafe-lookup-table' },
-        { text: 'Linux', link: '/cpp/Linux/ls' },
+        { text: 'Linux', link: '/cpp/Linux/ls_gpt' },
       ] },
       { text: '英语', link: '/markdown-examples' }
     ],
@@ -28,11 +28,12 @@ nav: [
           text: 'Linux命令',
           collapsed: true, // 开启折叠按钮，且默认收起
           items: [
-            { text: 'ls', link: '/cpp/Linux/ls' },
-            { text: 'grep', link: '/cpp/Linux/grep' },
-            { text: 'mkdir', link: '/cpp/Linux/mkdir' },
             { text: 'ls_gpt', link: '/cpp/Linux/ls_gpt' },
-            { text: 'mkdir_gpt', link: '/cpp/Linux/mkdir_gpt' }
+            { text: 'cd', link: '/cpp/Linux/cd' },
+            { text: 'pwd', link: '/cpp/Linux/pwd' },
+            { text: 'mkdir_gpt', link: '/cpp/Linux/mkdir_gpt' },
+            { text: 'rmdir', link: '/cpp/Linux/rmdir' },
+            { text: 'grep', link: '/cpp/Linux/grep' }
           ]
         }
       ],
@@ -56,6 +57,13 @@ nav: [
           items: [
             { text: '模板的实例化和具体化', link: '/cpp/Template/cpp-template-instantiation-specialization_gpt' },
             { text: '模板的实例化和具体化2', link: '/cpp/Template/c' }
+          ]
+        },
+        {
+          text: '名称空间',
+          collapsed: true, // 开启折叠按钮，且默认收起
+          items: [
+            { text: '名称空间的使用', link: '/cpp/namespace/CPP_namespace' }
           ]
         },
         {
