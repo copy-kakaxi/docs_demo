@@ -16,7 +16,7 @@ export default defineConfig({
 nav: [
       { text: '编程', items: [
         { text: 'C++', link: '/cpp/async/threadsafe-lookup-table' },
-        { text: 'Linux', link: '/cpp/Linux/ls_gpt' },
+        { text: 'Linux', link: '/cpp/Linux/Linux_1_30/ls_gpt' },
       ] },
       { text: '英语', link: '/markdown-examples' }
     ],
@@ -25,15 +25,40 @@ nav: [
       // 1. Linux 专属侧边栏（匹配 /cpp/Linux/ 开头的路径）
       '/cpp/Linux/': [
         {
-          text: 'Linux命令',
+          text: 'Linux命令（Linux_1_30）',
           collapsed: true, // 开启折叠按钮，且默认收起
           items: [
-            { text: 'ls_gpt', link: '/cpp/Linux/ls_gpt' },
-            { text: 'cd', link: '/cpp/Linux/cd' },
-            { text: 'pwd', link: '/cpp/Linux/pwd' },
-            { text: 'mkdir_gpt', link: '/cpp/Linux/mkdir_gpt' },
-            { text: 'rmdir', link: '/cpp/Linux/rmdir' },
-            { text: 'grep', link: '/cpp/Linux/grep' }
+            { text: '1.ls_gpt', link: '/cpp/Linux/Linux_1_30/ls_gpt' },
+            { text: '2.cd', link: '/cpp/Linux/Linux_1_30/cd' },
+            { text: '3.pwd', link: '/cpp/Linux/Linux_1_30/pwd' },
+            { text: '4.mkdir_gpt', link: '/cpp/Linux/Linux_1_30/mkdir_gpt' },
+            { text: '5.rmdir', link: '/cpp/Linux/Linux_1_30/rmdir' },
+            { text: '6.rm', link: '/cpp/Linux/Linux_1_30/rm' },
+            { text: '7.cp', link: '/cpp/Linux/Linux_1_30/cp' },
+            { text: '8.mv', link: '/cpp/Linux/Linux_1_30/mv' },
+            { text: '9.touch', link: '/cpp/Linux/Linux_1_30/touch' },
+            { text: '10.cat', link: '/cpp/Linux/Linux_1_30/cat' },
+            { text: '11.less', link: '/cpp/Linux/Linux_1_30/less' },
+            { text: '12.more', link: '/cpp/Linux/Linux_1_30/more' },
+            { text: '13.head', link: '/cpp/Linux/Linux_1_30/head' },
+            { text: '14.tail', link: '/cpp/Linux/Linux_1_30/tail' },
+            { text: '15.find', link: '/cpp/Linux/Linux_1_30/find' },
+            { text: '16.locate', link: '/cpp/Linux/Linux_1_30/locate' },
+            { text: '17.which', link: '/cpp/Linux/Linux_1_30/which' },
+            { text: '18.whereis', link: '/cpp/Linux/Linux_1_30/whereis' },
+            { text: '19.file', link: '/cpp/Linux/Linux_1_30/file' },
+            { text: '20.stat', link: '/cpp/Linux/Linux_1_30/stat' },
+            { text: '21.ln', link: '/cpp/Linux/Linux_1_30/ln' },
+            { text: '22.chmod', link: '/cpp/Linux/Linux_1_30/chmod' },
+            { text: '23.chown', link: '/cpp/Linux/Linux_1_30/chown' },
+            { text: '24.chgrp', link: '/cpp/Linux/Linux_1_30/chgrp' },
+            { text: '25.tar', link: '/cpp/Linux/Linux_1_30/tar' },
+            { text: '26.gzip', link: '/cpp/Linux/Linux_1_30/gzip' },
+            { text: '27.gunzip', link: '/cpp/Linux/Linux_1_30/gunzip' },
+            { text: '28.zip', link: '/cpp/Linux/Linux_1_30/zip' },
+            { text: '29.unzip', link: '/cpp/Linux/Linux_1_30/unzip' },
+            { text: '30.rsync', link: '/cpp/Linux/Linux_1_30/rsync' },
+            { text: '31.grep', link: '/cpp/Linux/Linux_1_30/grep' }
           ]
         }
       ],
